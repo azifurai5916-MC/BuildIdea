@@ -1,0 +1,11 @@
+name: BuildIdea
+version: 1.0
+main: com.example.buildidea.Main
+api-version: '1.20'
+author: azifurai5916
+description: ランダムに建築のお題を出してくれるプラグインです。
+
+commands:
+  buildidea:
+    description: 建築アイデアを表示します。
+    usage: /buildidea
